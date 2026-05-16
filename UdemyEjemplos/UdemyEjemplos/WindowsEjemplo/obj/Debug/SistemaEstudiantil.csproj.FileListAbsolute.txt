@@ -1,0 +1,13 @@
+C:\Users\Shark\source\repos\UdemyEjemplos\WindowsEjemplo\bin\Debug\WindowsEjemplo.exe.config
+C:\Users\Shark\source\repos\UdemyEjemplos\WindowsEjemplo\bin\Debug\WindowsEjemplo.exe
+C:\Users\Shark\source\repos\UdemyEjemplos\WindowsEjemplo\bin\Debug\WindowsEjemplo.pdb
+C:\Users\Shark\source\repos\UdemyEjemplos\WindowsEjemplo\bin\Debug\Logica.dll
+C:\Users\Shark\source\repos\UdemyEjemplos\WindowsEjemplo\bin\Debug\Logica.pdb
+C:\Users\Shark\source\repos\UdemyEjemplos\WindowsEjemplo\obj\Debug\SistemaEstudiantil.csproj.AssemblyReference.cache
+C:\Users\Shark\source\repos\UdemyEjemplos\WindowsEjemplo\obj\Debug\WindowsEjemplo.Form1.resources
+C:\Users\Shark\source\repos\UdemyEjemplos\WindowsEjemplo\obj\Debug\WindowsEjemplo.Properties.Resources.resources
+C:\Users\Shark\source\repos\UdemyEjemplos\WindowsEjemplo\obj\Debug\SistemaEstudiantil.csproj.GenerateResource.cache
+C:\Users\Shark\source\repos\UdemyEjemplos\WindowsEjemplo\obj\Debug\SistemaEstudiantil.csproj.CoreCompileInputs.cache
+C:\Users\Shark\source\repos\UdemyEjemplos\WindowsEjemplo\obj\Debug\SistemaE.99DDB65B.Up2Date
+C:\Users\Shark\source\repos\UdemyEjemplos\WindowsEjemplo\obj\Debug\WindowsEjemplo.exe
+C:\Users\Shark\source\repos\UdemyEjemplos\WindowsEjemplo\obj\Debug\WindowsEjemplo.pdb

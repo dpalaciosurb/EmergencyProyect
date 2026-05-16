@@ -1,0 +1,10 @@
+C:\Users\Shark\source\repos\UdemyEjemplos\WindowsEjemplo\bin\Debug\WindowsEjemplo.exe.config
+C:\Users\Shark\source\repos\UdemyEjemplos\WindowsEjemplo\bin\Debug\WindowsEjemplo.exe
+C:\Users\Shark\source\repos\UdemyEjemplos\WindowsEjemplo\bin\Debug\WindowsEjemplo.pdb
+C:\Users\Shark\source\repos\UdemyEjemplos\WindowsEjemplo\obj\Debug\WindowsEjemplo.csproj.AssemblyReference.cache
+C:\Users\Shark\source\repos\UdemyEjemplos\WindowsEjemplo\obj\Debug\WindowsEjemplo.Form1.resources
+C:\Users\Shark\source\repos\UdemyEjemplos\WindowsEjemplo\obj\Debug\WindowsEjemplo.Properties.Resources.resources
+C:\Users\Shark\source\repos\UdemyEjemplos\WindowsEjemplo\obj\Debug\WindowsEjemplo.csproj.GenerateResource.cache
+C:\Users\Shark\source\repos\UdemyEjemplos\WindowsEjemplo\obj\Debug\WindowsEjemplo.csproj.CoreCompileInputs.cache
+C:\Users\Shark\source\repos\UdemyEjemplos\WindowsEjemplo\obj\Debug\WindowsEjemplo.exe
+C:\Users\Shark\source\repos\UdemyEjemplos\WindowsEjemplo\obj\Debug\WindowsEjemplo.pdb
